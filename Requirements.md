@@ -151,3 +151,7 @@
 * Error logs shall be tracked in the system, so that the developer can investigate any problem that occurs in the system.
 
 * Register, login, post counts shall be reachable, so that the succeess of the the app can be tracked.
+
+* Annotations on posts shall be made in W3C Web Annotation Data Model.
+
+* Informative tags on posts should use Wikidata entities as tag names.
