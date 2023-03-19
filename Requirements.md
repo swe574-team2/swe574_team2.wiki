@@ -50,37 +50,37 @@
 
 ### Posts - Yeni
 
-1. 1. 1. A post shall mandatorily have a title, link and description.
+1. A post shall mandatorily have a title, link and description.
 
-1. 1. 1. A post shall optionally have an image.
-z
-1. 1. 1. If the post doesn’t have an image, there shall be no default image in the post.
+1. A post shall optionally have an image.
 
-1. 1. 1. A post shall belong to one or more spaces (it shall belong to at least one space).
+1. If the post doesn’t have an image, there shall be no default image in the post.
 
-1. 1. 1. In the post’s preview; the title, link and description of the post doesn’t have to be shown in full if they’re too long.
+1. A post shall belong to one or more spaces (it shall belong to at least one space).
 
-1. 1. 1. Title, link and description of the post shall be shown in full in the post’s own page.
+1. In the post’s preview; the title, link and description of the post doesn’t have to be shown in full if they’re too long.
 
-1. 1. 1. If available, the post should show a preview of the page when the cursor is hovered over the post’s link.
+1. Title, link and description of the post shall be shown in full in the post’s own page.
 
-1. 1. 1. A post shall have descriptive or informative tags (Wikidata entities).
+1. If available, the post should show a preview of the page when the cursor is hovered over the post’s link.
 
-1. 1. 1. When clicked on the post’s link, the post shall redirect to the linked webpage.
+1. A post shall have descriptive or informative tags (Wikidata entities).
 
-1. 1. 1. A post shall be liked or commented by other users based on the space policy and post owner’s preferences.
+1. When clicked on the post’s link, the post shall redirect to the linked webpage.
 
-1. 1. 1. A post shall be posted publicly to a space, or be kept private in the post owner’s personal space.
+1. A post shall be liked or commented by other users based on the space policy and post owner’s preferences.
 
-1. 1. 1. A post shall be added to favorite posts.
+1. A post shall be posted publicly to a space, or be kept private in the post owner’s personal space.
 
-1. 1. 1. A post and its different parts (image, parts of image, link, title, description etc.) shall be annotated.
+1. A post shall be added to favorite posts.
 
-1. 1. 1. A post shall be edited by its owner until it has interaction (likes, comments) from other users.
+1. A post and its different parts (image, parts of image, link, title, description etc.) shall be annotated.
 
-1. 1. 1. A post shall be deleted by its owner.
+1. A post shall be edited by its owner until it has interaction (likes, comments) from other users.
 
-1. 1. 1. A post shall be deleted by space owner or moderators based on the space policy.
+1. A post shall be deleted by its owner.
+
+1. A post shall be deleted by space owner or moderators based on the space policy.
 
 
 ### Space and Homepage
