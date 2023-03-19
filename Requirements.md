@@ -105,6 +105,21 @@
 
 * As a user, I want to like / unlike a post, so that I can encourage other users about sharing valuable content and enable users of the platform to be aware of valuable sharings.
 
+## Recomandations
+
+* The user should be able to see recommendation in a seperate page.
+
+* The user should be able to see recommendation with the same qualities as posts.
+
+* The user should be able to like and command on recommendations.
+
+* The system should be able to recommand posts which are liked by connections of the user.
+
+* The system should list posts according to their liked counts.
+
+* The system should be able to generate recommendations quickly and accurately.
+
+* The system should be able to handle peak usage times and be available to ensure a smooth user experience
 
 ## Non-functional Requirements
 
