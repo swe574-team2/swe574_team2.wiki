@@ -86,6 +86,8 @@
 
 1. As a user, I want to have Yes or No options when I am prompted about if I want to share the “duplicate” link or not, so that I can decide if it is still valuable to share it or not
 
+#### Space and Homepage
+
 
 ### Space and Homepage
 
