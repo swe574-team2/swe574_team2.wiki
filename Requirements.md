@@ -140,6 +140,31 @@
 
 * The system should be able to handle peak usage times and be available to ensure a smooth user experience
 
+
+Badge
+
+1-	Badges must be earned at the space level.
+2-	Users can earn badges in the categories of "the owner of the most liked post", "the person who shared the most posts", "the person whose post was recorded the most".
+3-	Each badge must have an icon.
+4-	A user should be able to have more than one badge.
+5-	A user should be able to earn badges in different spaces.
+6-	Badges earned by the user should be displayed on the profile page next to each space name they have joined.
+7-	When clicking on each of the badges that a user has won, all posts that earn this badge should be displayed in the relevant space.
+8-	“The most liked post” in a space should be displayed with an icon right next to the post title.
+9-	 If the badge of “the most liked post” changes, this badge should be transferred to the other post and the owner of the post the day following the day the title is deserved.
+10-	The user who lost the "Owner of the most liked post" badge should be able to have this badge, which turns into a black and white icon, for 5 more days.
+11-	The post that lost the badge of “the most liked post” should be able to have this badge, which turns into black and white, for 5 more days
+12-	“The most saved post” in a space should be displayed with an icon right next to the post title.
+13-	 If the title of “the most saved post” changes, this badge should be transferred to the other post and the owner of the post the day following the day the title is deserved.
+14-	The user who lost the badge of the owner of “the most saved post” should be able to have this badge for 5 more days with a black and white icon.
+15-	The post that lost the badge of “the most saved post” should be able to have this badge for 5 more days with a black and white icon.
+16-	The title of “the person who shares the most posts” should be given by looking at the data of the last 20 days.
+17-	If the badge of “the person who shares the most posts” changes, this badge should be given to the other post owner the day after the badge is deserved.
+18-	If the user loses the badge of “the person who shared the most posts”, this badge should stay for 5 more days with the black and white icon.
+19-	If a user receives a complaint and these complaints are approved, their badge in the relevant space should be revoked.
+
+
+
 ## Non-functional Requirements
 
 * Passwords shall be kept encrypted in the database, so that anyone cannot reach users' passwords even if a data leak occurs.
