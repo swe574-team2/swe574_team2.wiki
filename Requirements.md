@@ -82,6 +82,10 @@
 
 1. A post shall be deleted by space owner or moderators based on the space policy.
 
+1. As a user, I want to be prompted when I try to share a link which has already been shared in “the same space”, so that I can decide if I still want to share it or not.
+
+1. As a user, I want to have Yes or No options when I am prompted about if I want to share the “duplicate” link or not, so that I can decide if it is still valuable to share it or not
+
 
 ### Space and Homepage
 
