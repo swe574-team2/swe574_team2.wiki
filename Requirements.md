@@ -86,8 +86,25 @@
 
 1. As a user, I want to have Yes or No options when I am prompted about if I want to share the “duplicate” link or not, so that I can decide if it is still valuable to share it or not
 
-#### Space and Homepage
+#### Tags
 
+-Users should be able to create two types of tags: descriptive and informative.
+
+-Users should be able to create their informative tags while posting a new link. Users should be able to provide a name for the tag.
+
+-Users must be able to create informative tags such as 'to watch', 'interesting', 'good quality', 'needs improvement', etc.
+
+-Users should be able to associate multiple tags, both descriptive and informative, with each link they post.
+
+-Descriptive tags should be created via Wikidata, and users should be able to search and select tags from the existing Wikidata database.
+
+-The system must provide auto-completion suggestions for tag names based on the keywords entered by the user.
+
+-The system should be scalable to handle increasing numbers of users and tags in the future.
+
+-The system should be reliable and ensure that all tags are accurately associated with the corresponding links.
+
+-The system must store the tag name, tag type, and associated links for each tag created by a user.
 
 ### Space and Homepage
 
