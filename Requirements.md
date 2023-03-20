@@ -58,7 +58,7 @@
 
 1. A post shall be posted publicly to a space, or be kept private in the post owner’s personal space.
 
-1. A post shall be added to favorite posts.
+1. A post shall be added to (or removed from) favorite posts.
 
 1. A post and its different parts (image, parts of image, link, title, description etc.) shall be annotated.
 
@@ -67,6 +67,10 @@
 1. A post shall be deleted by its owner.
 
 1. A post shall be deleted by space owner or moderators based on the space policy.
+
+1. If a post contains the same link as another post shared in the "same space", the user should be informed about the link duplication and give confirmation if they want to share another post with the same link.
+
+1.
 
 1. As a user, I want to be prompted when I try to share a link which has already been shared in “the same space”, so that I can decide if I still want to share it or not.
 
