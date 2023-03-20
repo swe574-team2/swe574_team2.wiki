@@ -22,20 +22,6 @@
 
 ### Posts
 
-* As a user, I want to write a post, so that I can share an information with other users about the topic I want.
-
-* As a user, I want to edit any post that I have shared in the past, so that I can correct the content of my post.
-
-* As a user, I want to delete any post that I have shared in the past, so that I can remove a content that I don't want to be present.
-
-* As a user, I want to add external web urls to my posts, so that my posts can direct users of the platform to the related content.
-
-* As a user, I want to edit external web urls of my posts, so that I can change the url if I made a mistake or I found a more appropriate web page.
-
-* As a user, I want to add some tags for my posts, so that my posts can be filtered out by specifiying the tags on it.
-
-* As a user, I want to edit tags of my posts, so that my posts can be filtered out by specifiying the desired tags on it.
-
 * As a user, I want to save a specific post, so that I can take a look at it later.
 
 * As a user, I want to unsave a specific post, so that I can keep my saved posts space neat.
