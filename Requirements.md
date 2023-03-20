@@ -30,9 +30,9 @@
 
 1. A post shall belong to one or more spaces (it shall belong to at least one space).
 
-1. In the post’s preview; the title, link and description of the post doesn’t have to be shown in full if they’re too long.-------
+1. In the post’s preview; the title, link and description of the post doesn’t have to be shown in full if they’re too long.
 
-1. Title, link and description of the post shall be shown in full in the post’s own page.--------
+1. Title, link and description of the post shall be shown in full in the post’s own page.
 
 1. If available, the post should show a preview of the page when the cursor is hovered over the post’s link.
 
