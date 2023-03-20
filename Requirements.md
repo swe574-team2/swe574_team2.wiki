@@ -94,6 +94,50 @@
 
 * As a user, I want to like / unlike a post, so that I can encourage other users about sharing valuable content and enable users of the platform to be aware of valuable sharings.
 
+### Space Contributor Policies
+
+1. Any member of the space:
+
+* Any member of the space can create new posts and add them to the space.
+
+* They can edit or delete their own posts.
+
+* They can view and interact with other posts within the space, such as commenting or adding annotations.
+
+* They cannot edit or delete posts created by other members.
+
+1. Only users who have been granted posting rights:
+
+* The owner of the space can grant posting rights to specific users.
+
+* Users with posting rights can create new posts and add them to the space.
+
+* They can edit or delete their own posts.
+
+* They can view and interact with other posts within the space, such as commenting or adding annotations.
+
+* They cannot edit or delete posts created by other users without posting rights.
+
+* The owner of the space can revoke posting rights at any time.
+
+1. Only moderators:
+
+* The owner of the space can assign moderator roles to specific users.
+
+* Moderators can create new posts and add them to the space.
+
+* They can edit or delete any posts within the space.
+
+* They can view and interact with other posts within the space, such as commenting or adding annotations.
+
+* They can warn and remove abusive content from posts.
+
+* They can warn users who are disruptive, such as posting way too many things, or duplicates, etc.
+
+* They can block users who continue to post inappropriate content despite warnings.
+
+* They can permanently remove users who have been blocked.
+
 ### Recommendations
 
 * The user should be able to see recommendation in a separate page.
