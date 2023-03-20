@@ -174,6 +174,22 @@
 
 1. “The most liked post” in a space should be displayed with an icon right next to the post title.
 
+### Search Functionality
+
+1. The search function should allow users to search for posts and spaces based on keywords contained within their titles, descriptions, and tags.
+
+1. The search function should allow users to filter their results by date, relevance, popularity, and other relevant criteria.
+
+1. The search function should be able to return results for posts and spaces even if the user misspells the keywords or uses synonyms.
+
+1. The search function should also be able to suggest related posts and spaces to the user based on their search query.
+
+1. The search function should allow users to search for posts and spaces based on their annotations, either by filtering for specific types of annotations or searching for keywords within the annotations themselves.
+
+1. The search function should be able to prioritize the results that have been annotated by users with a higher reputation or badge level.
+
+1. The search function should also allow users to search for posts and spaces based on the user who created them, or the user who contributed to them in some way (such as by annotating or commenting on them).
+
 
 ### Non-functional Requirements
 
