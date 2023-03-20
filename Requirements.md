@@ -190,6 +190,41 @@
 
 1. The search function should also allow users to search for posts and spaces based on the user who created them, or the user who contributed to them in some way (such as by annotating or commenting on them).
 
+### Warning and Removing People About Abusive Content
+Owners can define the policies of the space:
+
+* The owner of the space can set policies for how contributions can be made to the space.
+
+1. They can choose who is allowed to create new posts and who has editing and deletion rights for posts.
+
+1. They can set rules for what type of content is allowed in the space, and what type of content is not allowed.
+
+1. They can assign roles to members, such as moderators or users with posting rights.
+
+1. They can change the policies and roles at any time.
+
+* Moderators can manage and remove abusive content:
+
+1. Moderators can view all posts within the space.
+
+1. They can identify posts that violate the policies of the space or contain abusive content.
+
+1. They can remove or edit posts that violate the policies of the space or contain abusive content.
+
+1. They can send warnings to users who violate the policies of the space, such as posting duplicates or irrelevant content.
+
+1. Moderators can track the number of warnings given to users and take further action if necessary.
+
+* Moderators can warn people who are disruptive:
+
+1. Moderators can send warnings to users who are disruptive, such as posting way too many things or duplicates.
+
+1. They can explain to the user what they did wrong and why it is not acceptable.
+
+1. They can suggest ways for the user to improve their contributions to the space.
+
+1. If the user continues to be disruptive, moderators can take further action, such as blocking or permanently removing the user from the space.
+
 
 ### Non-functional Requirements
 
