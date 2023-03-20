@@ -96,19 +96,19 @@
 
 ## Recomandations
 
-* The user should be able to see recommendation in a seperate page.
+* The user should be able to see recommendation in a separate page.
 
-* The user should be able to see recommendation with the same **qualities** as posts. ---------
+* The user should be able to see recommendation with the same **qualities** as posts. --
 
-* The user should be able to like and comment on recommendations.-----------
+* The user should be able to like and comment on recommendations.--
 
 * The system should be able to recommend posts which are liked by connections of the user.
 
 * The system should list posts according to their liked counts.
 
-*** The system should be able to generate recommendations quickly and accurately. ----------**
+* The system should be able to generate recommendations quickly and accurately. --
 
-* The system should be able to handle peak usage times and be available to ensure a smooth user experience ----------
+* The system should be able to handle peak usage times and be available to ensure a smooth user experience --
 
 
 Badge
