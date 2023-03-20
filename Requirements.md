@@ -22,20 +22,6 @@
 
 ### Posts
 
-* As a user, I want to save a specific post, so that I can take a look at it later.
-
-* As a user, I want to unsave a specific post, so that I can keep my saved posts space neat.
-
-* As a user, I want to see the preview of the shared urls on the platform, so that I can see if the link will direct me to a web page that is worth visiting.
-
-* As a user, I want to give my comments to the desired posts, so that others can see my opinion about the topic.
-
-* As a user, I want to be prompted when I try to share a link which has already been shared in “the same space”, so that I can decide if I still want to share it or not.
-
-* As a user, I want to have Yes or No options when I am prompted about if I want to share the “duplicate” link or not, so that I can decide if it is still valuable to share it or not
-
-### Posts - Yeni
-
 1. A post shall mandatorily have a title, link and description.
 
 1. A post shall optionally have an image.
@@ -69,12 +55,6 @@
 1. A post shall be deleted by space owner or moderators based on the space policy.
 
 1. If a post contains the same link as another post shared in the "same space", the user should be informed about the link duplication and give confirmation if they want to share another post with the same link.
-
-1.
-
-1. As a user, I want to be prompted when I try to share a link which has already been shared in “the same space”, so that I can decide if I still want to share it or not.
-
-1. As a user, I want to have Yes or No options when I am prompted about if I want to share the “duplicate” link or not, so that I can decide if it is still valuable to share it or not
 
 #### Tags
 
