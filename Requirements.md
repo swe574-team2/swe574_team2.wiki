@@ -2,18 +2,6 @@
 [SWE574 Team2 - Requirements Document](https://docs.google.com/document/d/1lXX-tQM_tXlejoArsZME0VLQj65NrZDN6twL7_s8VSc/edit?usp=sharing)
 
 
-SWE 574 Team 2 - Requirements Document
-
-GLOSSARY
-
-
-
-
-
-
-
-REQUIREMENTS
-
     1. Space
         1.1. Creating Space
             1.1.1. Every user can create a new space.
