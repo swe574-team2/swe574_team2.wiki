@@ -2,6 +2,33 @@
 [SWE574 Team2 - Requirements Document](https://docs.google.com/document/d/1lXX-tQM_tXlejoArsZME0VLQj65NrZDN6twL7_s8VSc/edit?usp=sharing)
 
 
+## Glossary
+
+**Application:** A web application created as a blog
+
+**User:** The person who registered the web application
+
+**Space:** The area in the blog application, which is divided according to the content topics, where you can become a member, and where the post is shared.
+
+**Post:** Posts created by space members that contain mandatory title, content, link, tag and optionally photo.
+
+**Platform:** Locations viewable in the app for a user
+
+**Tag:** Post titles' labels
+
+Space Policy: Document defining role distributions and role authorizations in Space
+
+**Member:** Everyone who has joined Space
+
+**Owner:** The creator of the space
+
+**Moderator:** The most authorized member after the owner in the space, determined by the owner and whose authorizations are defined in the Space Policy.
+
+**Badge:** Rewards given to space members when defined achievements are achieved
+
+
+## Requirements
+
 ####    1. Space
         1.1. Creating Space
             1.1.1. Every user can create a new space.
