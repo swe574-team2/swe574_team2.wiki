@@ -111,6 +111,9 @@ Space Policy: Document defining role distributions and role authorizations in Sp
 ####    12. Notification 
         12.1. Users should be able to enable or disable notifications. 
         12.2. Users should be able to view the relevant content when they click on a notification.
-        12.3. Users should be able to mark notifications as read or unread. 
-        12.4. Users can receive various notifications such as new messages, follower requests, likes, and comments. 
-        12.5. Users should be able to mute notifications.
+        12.3. Users should be able to mark notifications as read or unread.
+        12.4. Users should receive "new message" notification.
+        12.5. Users should recieve "follower request" notification.
+        12.6. Users should recieve "like" notification, when someone liked their post.
+        12.7. Users should recieve "comment" notification, when someone commented about their post.
+        12.8. Users should be able to mute notifications.
