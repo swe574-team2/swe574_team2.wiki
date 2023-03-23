@@ -80,3 +80,9 @@
         10.3. Users should be able to logout from site so that no one else can access their account from the same computer.
         10.4. Users should be be able to reset their password if they forget it so that they can keep accessing their account.
 ###    11. Annotation
+###    12. Notification 
+         12.1. Users should be able to enable or disable notifications. 
+         12.2. Users should be able to view the relevant content when they click on a notification.
+         12.3. Users should be able to mark notifications as read or unread. 
+         12.4. Users can receive various notifications such as new messages, follower requests, likes, and comments. 
+         12.5. Users should be able to mute notifications.
