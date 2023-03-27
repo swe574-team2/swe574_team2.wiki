@@ -32,7 +32,7 @@ Space Policy: Document defining role distributions and role authorizations in Sp
 
 ####    1. Space
         1.1. Creating Space
-            1.1.1. Every user can create a new space.
+            1.1.1. A registered user with a verified email shall be able to create a new space by providing a unique name, a brief description, and selecting a category from a predefined list.
             1.1.2. Each space should have a unique space name, and a description.
             1.1.3. Each space should have a space policy selected by the space owner (public or private).
         1.2. Joining Space
@@ -42,14 +42,14 @@ Space Policy: Document defining role distributions and role authorizations in Sp
             1.3.1. Space owner will be able to select moderators from the members of the space.
             1.3.2. Members of the space will have the permissions with respect to the policy of the space and their roles.
 ####    2. Posts
-        2.1. A post shall mandatorily have a title, link and description.
+        2.1. A user shall be able to create a post by providing a mandatory title, URL, and a description.
         2.2. A post shall optionally have an image.
         2.3. If the post doesn’t have an image, there shall be no default image in the post.
-        2.4. A post shall belong to one or more spaces (it shall belong to at least one space).
+        2.4. Each post must be associated with at least one space.
         2.5. In the post’s preview; the title, link and description of the post doesn’t have to be shown in full if they’re too long.
         2.6. Title, link and description of the post shall be shown in full in the post’s own page.
         2.7. If available, the post should show a preview of the page when the cursor is hovered over the post’s link.
-        2.8. A post shall have descriptive or informative tags (Wikidata entities).
+        2.8. A post shall have descriptive or informative tags that are relevant to the content and can be found in the glossary. Tags may include Wikidata entities or other relevant terms.
         2.9. When clicked on the post’s link, the post shall redirect to the linked webpage.
         2.10. A post shall be liked or commented by other users if they’re a member of the space.
         2.11. A post shall be posted publicly to a space, or be kept private in the post owner’s personal space.
@@ -108,6 +108,8 @@ Space Policy: Document defining role distributions and role authorizations in Sp
         10.3. Users should be able to logout from site so that no one else can access their account from the same computer.
         10.4. Users should be be able to reset their password if they forget it so that they can keep accessing their account.
 ####    11. Annotation
+        11.1. Users shall be able to annotate posts with comments, questions, or additional information related to the content. 
+        11.2. Annotations may be visible to other users depending on the space and post settings.
 ####    12. Notification 
         12.1. Users should be able to enable or disable notifications. 
         12.2. Users should be able to view the relevant content when they click on a notification.
