@@ -110,7 +110,7 @@ Space Policy: Document defining role distributions and role authorizations in Sp
 ####    11. Annotation
         11.1. Users shall be able to annotate posts with additional information related to the content. 
         11.2. Annotations may be visible to other users depending on the space and post settings.
-        11.3. Annotations shall satisfied W3C data model.
+        11.3. Annotations shall satisfy W3C data model.
 ####    12. Notification 
         12.1. Users should be able to enable or disable notifications. 
         12.2. Users should be able to view the relevant content when they click on a notification.
