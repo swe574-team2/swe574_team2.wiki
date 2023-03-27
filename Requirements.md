@@ -108,7 +108,7 @@ Space Policy: Document defining role distributions and role authorizations in Sp
         10.3. Users should be able to logout from site so that no one else shall be able to access their account from the same computer.
         10.4. Users should be be able to reset their password if they forget it so that they shall keep accessing their account.
 ####    11. Annotation
-        11.1. Users shall be able to annotate posts with comments, questions, or additional information related to the content. 
+        11.1. Users shall be able to annotate posts with additional information related to the content. 
         11.2. Annotations may be visible to other users depending on the space and post settings.
 ####    12. Notification 
         12.1. Users should be able to enable or disable notifications. 
